@@ -30,11 +30,11 @@ Bilişim Güvenliği Teknolojisi öğrencisi (Ondokuz Mayıs Üniversitesi) · O
 
 ## Platformlar & İletişim
 
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-efegucluturk-212C42?style=flat&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/efegucluturk)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-efew45-212C42?style=flat&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/efew45)
 [![Hack The Box](https://img.shields.io/badge/Hack_The_Box-4314805-9FEF00?style=flat&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/users/4314805)
 [![GitHub](https://img.shields.io/badge/GitHub-efe--gucluturk-181717?style=flat&logo=github&logoColor=white)](https://github.com/efe-gucluturk)
 
 ### CTF & Lab İlerlemesi
 
-<a href="https://tryhackme.com/p/efegucluturk"><img src="https://tryhackme-badges.s3.amazonaws.com/efegucluturk.png" alt="TryHackMe rozeti" height="130"></a>
+<a href="https://tryhackme.com/p/efew45"><img src="https://tryhackme-badges.s3.amazonaws.com/efew45.png" alt="TryHackMe rozeti" height="130"></a>
 <a href="https://app.hackthebox.com/users/4314805"><img src="https://www.hackthebox.eu/badge/image/4314805" alt="Hack The Box rozeti" height="130"></a>
