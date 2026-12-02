@@ -1,27 +1,33 @@
 # Efe Güçlütürk
 
-I'm a first-year Information Security Technology (Bilişim Güvenliği Teknolojisi) student at Ondokuz Mayıs University (OMÜ). I'm interested in offensive security, web penetration testing, application security, and detection fundamentals.
+Bilişim Güvenliği Teknolojisi öğrencisi (Ondokuz Mayıs Üniversitesi) · Offensive Security & Security Automation geliştiricisi · Samsun, Türkiye
 
-I learn mostly by doing: working through labs on TryHackMe and Hack The Box, and building small open-source Python security tools to understand how attacks and defenses work under the hood.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-## Hands-On Learning Projects
+## Odak Alanları
 
-| Project | What it is | What I built it to learn |
-|---|---|---|
-| [`vigilhub`](https://github.com/efe-gucluturk/vigilhub) | A unified security command center and cross-tool correlation engine (FastAPI, WebSockets, Next.js, local Ollama) that links VigilSIEM, GitVigil, and ReconVigil findings onto shared assets | Connecting findings from separate tools, asset correlation, real-time dashboards, running a local LLM |
-| [`vigilsiem`](https://github.com/efe-gucluturk/vigilsiem) | A mini-SIEM and log parser | Detection rules, log normalization, OWASP API Top 10 defenses |
-| [`gitvigil`](https://github.com/efe-gucluturk/gitvigil) | A Git history secret and IaC misconfiguration scanner | Regex/entropy detection, SARIF reporting, secure CLI design |
-| [`reconvigil`](https://github.com/efe-gucluturk/reconvigil) | An attack surface and web recon tool | DNS enumeration, subdomain takeover checks, HTTP security headers, SSRF protections |
-| [`sec-learning-lab`](https://github.com/efe-gucluturk/sec-learning-lab) | A 7-day hands-on Python security and networking practice log (3 mini-exercises per day, 21 total) | Subnetting, socket port checks, log parsing, TLS inspection, packet unpacking |
-| [`siber-rota`](https://github.com/efe-gucluturk/siber-rota) ([live](https://efe-gucluturk.github.io/siber-rota/)) | A single-file study planner with a 40-week junior SOC roadmap, typing tests, quizzes, spaced-repetition English vocabulary and one-click commits of English study notes | Building a sustainable daily study system, tracking progress with data, writing frontend code without a backend or API keys |
+- **Penetration Testing:** web uygulama güvenliği, OWASP Top 10
+- **Web & Network Recon:** saldırı yüzeyi keşfi, DNS, HTTP başlık analizi
+- **SIEM / Log Korelasyonu:** log normalizasyonu, tespit kuralları, MITRE ATT&CK temelleri
+- **Python / FastAPI Güvenlik Araçları:** güvenli CLI ve API tasarımı
+- **Full-Stack Otomasyon:** yerel LLM (Ollama), zamanlanmış görevler, raporlama
 
-## What I'm Currently Studying & Practicing
+## Öne Çıkan Projeler
 
-- Following my own 40-week roadmap toward a junior SOC analyst role ([`siber-rota`](https://github.com/efe-gucluturk/siber-rota)), about 3 focused hours a day
-- Building typing speed toward 80 WPM at 95% accuracy
-- Improving my technical English: I write my daily study notes in English and commit them
-- Working through the 7-day Python security practice challenge (`sec-learning-lab`) alongside first-year coursework (Networking Fundamentals, Programming, Web Security)
-- Web Application Security & OWASP Top 10
-- Log Analysis, Detection Engineering & MITRE ATT&CK basics
-- Python security tooling, Linux & networking fundamentals
-- TryHackMe & Hack The Box labs
+| Proje | Açıklama |
+|---|---|
+| [`vigilhub`](https://github.com/efe-gucluturk/vigilhub) | VigilSIEM, GitVigil ve ReconVigil bulgularını ortak varlıklar üzerinde ilişkilendiren merkezi komuta paneli ve korelasyon motoru. |
+| [`vigilsiem`](https://github.com/efe-gucluturk/vigilsiem) | FastAPI ve YAML kurallarıyla çalışan mini SIEM; log anomali tespiti ve OWASP API Top 10 sertleştirmesi. |
+| [`gitvigil`](https://github.com/efe-gucluturk/gitvigil) | Git geçmişinde gizli anahtar ve IaC yanlış yapılandırma tarayıcısı; SARIF/HTML raporlama, pre-commit desteği. |
+| [`reconvigil`](https://github.com/efe-gucluturk/reconvigil) | Saldırı yüzeyi yönetimi ve web recon aracı; DNS takeover tespiti, drift takibi, XSS-güvenli raporlar. |
+| [`sec-learning-lab`](https://github.com/efe-gucluturk/sec-learning-lab) | Python ile güvenlik ve ağ pratikleri; ayrıca günlük otomatik üretilen mikro-modüller. |
+| [`sec-learning-30days`](https://github.com/efe-gucluturk/sec-learning-30days) | 30 günlük Python güvenlik programı: ağ, log analizi, web güvenliği, kriptografi. |
+
+## Platformlar & İletişim
+
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-KULLANICI_ADI-212C42?style=flat&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/KULLANICI_ADI)
+[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-KULLANICI_ADI-9FEF00?style=flat&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/users/KULLANICI_ID)
+[![GitHub](https://img.shields.io/badge/GitHub-efe--gucluturk-181717?style=flat&logo=github&logoColor=white)](https://github.com/efe-gucluturk)
