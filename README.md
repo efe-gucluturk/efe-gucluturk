@@ -36,5 +36,4 @@ Bilişim Güvenliği Teknolojisi öğrencisi (Ondokuz Mayıs Üniversitesi) · O
 
 ### CTF & Lab İlerlemesi
 
-<a href="https://tryhackme.com/p/efew45"><img src="https://tryhackme-badges.s3.amazonaws.com/efew45.png" alt="TryHackMe rozeti" height="130"></a>
-<a href="https://app.hackthebox.com/users/4314805"><img src="https://www.hackthebox.eu/badge/image/4314805" alt="Hack The Box rozeti" height="130"></a>
+<a href="https://app.hackthebox.com/users/4314805"><img src="https://www.hackthebox.eu/badge/image/4314805" alt="Hack The Box rozeti" height="50"></a>
