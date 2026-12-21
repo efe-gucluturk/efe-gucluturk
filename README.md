@@ -17,17 +17,6 @@ Bilişim Güvenliği Teknolojisi öğrencisi (Ondokuz Mayıs Üniversitesi) · O
 - **Python ile Güvenlik Araçları:** recon, log analizi ve tespit araçları; güvenli CLI ve API tasarımı
 - **SIEM / Tespit Mühendisliği (yan odak):** log normalizasyonu, YAML tespit kuralları, MITRE ATT&CK temelleri
 
-## Öne Çıkan Projeler
-
-| Proje | Açıklama |
-|---|---|
-| [`vigilhub`](https://github.com/efe-gucluturk/vigilhub) | VigilSIEM, GitVigil ve ReconVigil bulgularını ortak varlıklar üzerinde ilişkilendiren merkezi komuta paneli ve korelasyon motoru. |
-| [`vigilsiem`](https://github.com/efe-gucluturk/vigilsiem) | FastAPI ve YAML kurallarıyla çalışan mini SIEM; log anomali tespiti ve OWASP API Top 10 sertleştirmesi. |
-| [`gitvigil`](https://github.com/efe-gucluturk/gitvigil) | Git geçmişinde gizli anahtar ve IaC yanlış yapılandırma tarayıcısı; SARIF/HTML raporlama, pre-commit desteği. |
-| [`reconvigil`](https://github.com/efe-gucluturk/reconvigil) | Saldırı yüzeyi yönetimi ve web recon aracı; DNS takeover tespiti, drift takibi, XSS-güvenli raporlar. |
-| [`sec-learning-lab`](https://github.com/efe-gucluturk/sec-learning-lab) | Python ile güvenlik ve ağ pratikleri; ayrıca günlük otomatik üretilen mikro-modüller. |
-| [`sec-learning-30days`](https://github.com/efe-gucluturk/sec-learning-30days) | 30 günlük Python güvenlik programı: ağ, log analizi, web güvenliği, kriptografi. |
-
 ## SOC Araç Seti (savunma odaklı)
 
 Hepsi yalnızca Python standart kütüphanesi kullanır, çevrimdışı çalışır ve testlidir.
