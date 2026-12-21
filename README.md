@@ -1,9 +1,8 @@
 # Efe Güçlütürk
 
-Bilişim Güvenliği Teknolojisi öğrencisi (Ondokuz Mayıs Üniversitesi) · Offensive Security & Security Automation geliştiricisi · Samsun, Türkiye
+Bilişim Güvenliği Teknolojisi öğrencisi (Ondokuz Mayıs Üniversitesi) · SOC / tespit odaklı güvenlik aracı geliştiricisi · Samsun, Türkiye
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
@@ -11,11 +10,11 @@ Bilişim Güvenliği Teknolojisi öğrencisi (Ondokuz Mayıs Üniversitesi) · O
 
 Öğrenme sürecindeyim; aşağıdakiler CTF/lab pratiği ve kendi yazdığım araçlarla ilerlettiğim konular:
 
-- **Linux Yönetimi & Privilege Escalation:** yetki yükseltme temelleri, SUID/sudo/cron yanlış yapılandırmaları, CTF makineleri
-- **Web Uygulama Pentesting:** OWASP Top 10, Burp Suite ile manuel test, PortSwigger ve TryHackMe odaları
-- **Ağ Keşfi & Recon:** Nmap, servis/port keşfi, DNS ve HTTP başlık analizi, saldırı yüzeyi haritalama
+- **SIEM / Tespit Mühendisliği:** log normalizasyonu, YAML tespit kuralları, MITRE ATT&CK temelleri
 - **Python ile Güvenlik Araçları:** recon, log analizi ve tespit araçları; güvenli CLI ve API tasarımı
-- **SIEM / Tespit Mühendisliği (yan odak):** log normalizasyonu, YAML tespit kuralları, MITRE ATT&CK temelleri
+- **Linux Yönetimi & Privilege Escalation:** yetki yükseltme temelleri, SUID/sudo/cron yanlış yapılandırmaları, CTF makineleri
+- **Ağ Keşfi & Recon:** Nmap, servis/port keşfi, DNS ve HTTP başlık analizi, saldırı yüzeyi haritalama
+- **Web Uygulama Pentesting:** OWASP Top 10, Burp Suite ile manuel test, PortSwigger ve TryHackMe odaları
 
 ## SOC Araç Seti (savunma odaklı)
 
